@@ -1,0 +1,1 @@
+Glad you asked. This app displays data from the Content API in a useful way - as charts and tables.
